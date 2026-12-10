@@ -10,6 +10,16 @@ This project diagnoses 10-minute delivery SLA bottlenecks across **17 dark store
 * **Concentrated Hotspots:** Just **3 of 32 cluster-by-day-part segments** account for `13.3%` of order volume (`659` orders) yet generate **`40.5%` of all late deliveries** (`468` late orders).
 * **Isolated Stage Failures:** Each hotspot is driven by a single operational bottleneck rather than simultaneous picking and riding delays:
 
+## Visual Insights
+
+### 1. Pick vs. Ride Bottleneck Breakdown by Dark Store
+![Store Bottleneck Breakdown](1_store_bottleneck_breakdown.png)
+
+### 2. Hourly Order Surge vs. SLA Breach Trend
+![Hourly SLA Breach Trend](2_hourly_sla_breach_trend.png)
+
+### 3. SLA Breach Rate by Day Part
+![Day Part SLA Breaches](3_daypart_sla_breaches.png)
 | Rank | Cluster — Day Part | City | Orders | Compliance | Late Orders | Slow Stage | Root Cause |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
 | **1** | **Andheri-Bandra West — Evening** | Mumbai | 294 | `9.2%` | 267 (`23.1%`) | **Picking** (`+3.73m` excess) | Store-wide evening picking congestion (`7.59m` vs `3.86m` avg) |
